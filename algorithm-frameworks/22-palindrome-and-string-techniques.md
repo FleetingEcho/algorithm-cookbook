@@ -47,10 +47,10 @@ flowchart LR
 
 | #   | 题号                                                           | 题目               | 难度 | 核心考点            | 推荐指数 |
 | --- | -------------------------------------------------------------- | ------------------ | :--: | ------------------- | :------: |
-| 8   | [13](https://leetcode.cn/problems/roman-to-integer/)           | 罗马数字转整数     |  🟢  | 哈希映射 + 特殊情况 |    ⭐    |
-| 9   | [14](https://leetcode.cn/problems/longest-common-prefix/)      | 最长公共前缀       |  🟢  | 纵向扫描            |    ⭐    |
-| 10  | [43](https://leetcode.cn/problems/multiply-strings/)           | 字符串相乘         |  🟡  | 竖式模拟            |   ⭐⭐   |
-| 11  | [151](https://leetcode.cn/problems/reverse-words-in-a-string/) | 反转字符串中的单词 |  🟡  | 双端队列 / 原地反转 |   ⭐⭐   |
+| 1   | [13](https://leetcode.cn/problems/roman-to-integer/)           | 罗马数字转整数     |  🟢  | 哈希映射 + 特殊情况 |    ⭐    |
+| 2   | [14](https://leetcode.cn/problems/longest-common-prefix/)      | 最长公共前缀       |  🟢  | 纵向扫描            |    ⭐    |
+| 3   | [43](https://leetcode.cn/problems/multiply-strings/)           | 字符串相乘         |  🟡  | 竖式模拟            |   ⭐⭐   |
+| 4   | [151](https://leetcode.cn/problems/reverse-words-in-a-string/) | 反转字符串中的单词 |  🟡  | 双端队列 / 原地反转 |   ⭐⭐   |
 
 ---
 

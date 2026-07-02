@@ -90,6 +90,32 @@ for (const file of frameworkMarkdown) {
   if (ts > 0 && py === 0) errors.push(`TypeScript without Python: ${rel(file)}`);
 }
 
+// Problem tables: rows must be numbered 1..n with no duplicate LC numbers per table.
+for (const file of frameworkMarkdown) {
+  const lines = fs.readFileSync(file, 'utf8').split('\n');
+  let expected = null;
+  let seen = null;
+  for (let i = 0; i < lines.length; i++) {
+    const row = lines[i].match(/^\|\s*(\d+)\s*\|\s*\[(\d+)\]\(https:\/\/leetcode/);
+    if (row) {
+      if (expected === null) {
+        expected = 1;
+        seen = new Set();
+      }
+      const [, idx, lc] = row;
+      if (Number(idx) !== expected) {
+        errors.push(`Table numbering in ${rel(file)}:${i + 1}: row #${idx}, expected #${expected}`);
+        expected = Number(idx);
+      }
+      if (seen.has(lc)) errors.push(`Duplicate problem in table ${rel(file)}:${i + 1}: LC ${lc}`);
+      seen.add(lc);
+      expected += 1;
+    } else if (!lines[i].startsWith('|')) {
+      expected = null;
+    }
+  }
+}
+
 console.log(`Algorithm framework files: ${frameworkMarkdown.length}`);
 console.log(`Mermaid charts: ${mermaid}`);
 console.log(`TypeScript code blocks: ${tsBlocks}`);

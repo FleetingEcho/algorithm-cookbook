@@ -19,19 +19,17 @@
 | 5   | [74](https://leetcode.cn/problems/search-a-2d-matrix/)                                      | 搜索二维矩阵                               |  🟡  | 二维转一维二分     |   ⭐⭐   |
 | 6   | [81](https://leetcode.cn/problems/search-in-rotated-sorted-array-ii/)                       | 搜索旋转排序数组 II                        |  🟡  | 有重复值的旋转数组 |  ⭐⭐⭐  |
 | 7   | [278](https://leetcode.cn/problems/first-bad-version/)                                      | 第一个错误的版本                           |  🟢  | 二分找第一个 true  |    ⭐    |
-| 4   | [69](https://leetcode.cn/problems/sqrtx/)                                                   | x 的平方根                                 |  🟢  | 答案二分           |   ⭐⭐   |
-| 5   | [367](https://leetcode.cn/problems/valid-perfect-square/)                                   | 有效的完全平方数                           |  🟢  | 二分验证           |    ⭐    |
-| 6   | [153](https://leetcode.cn/problems/find-minimum-in-rotated-sorted-array/)                   | 寻找旋转排序数组中的最小值                 |  🟡  | 旋转数组           |   ⭐⭐   |
-| 7   | [33](https://leetcode.cn/problems/search-in-rotated-sorted-array/)                          | 搜索旋转排序数组                           |  🟡  | 旋转数组 + 目标    |  ⭐⭐⭐  |
-| 7   | [278](https://leetcode.cn/problems/first-bad-version/)                                      | 第一个错误的版本                           |  🟢  | 二分找第一个 true  |    ⭐    |
-| 8   | [658](https://leetcode.cn/problems/find-k-closest-elements/)                                | 找到 K 个最接近的元素                      |  🟡  | 二分 + 双指针扩展  |   ⭐⭐   |
-| 9   | [162](https://leetcode.cn/problems/find-peak-element/)                                      | 寻找峰值                                   |  🟡  | 局部单调性         |   ⭐⭐   |
-| 10  | [852](https://leetcode.cn/problems/peak-index-in-a-mountain-array/)                         | 山脉数组的峰顶索引                         |  🟢  | 二分找峰顶         |   ⭐⭐   |
-| 11  | [875](https://leetcode.cn/problems/koko-eating-bananas/)                                    | 爱吃香蕉的珂珂                             |  🟡  | **答案二分**       |  ⭐⭐⭐  |
-| 12  | [1011](https://leetcode.cn/problems/capacity-to-ship-packages-within-d-days/)               | 在 D 天内送达包裹的能力                    |  🟡  | **答案二分**       |  ⭐⭐⭐  |
-| 13  | [1283](https://leetcode.cn/problems/find-the-smallest-divisor-given-a-threshold/)           | 使结果不超过阈值的最小除数                 |  🟡  | **答案二分**       |  ⭐⭐⭐  |
-| 14  | [410](https://leetcode.cn/problems/split-array-largest-sum/)                                | 分割数组的最大值                           |  🔴  | 答案二分           |  ⭐⭐⭐  |
-| 15  | [4](https://leetcode.cn/problems/median-of-two-sorted-arrays/)                              | 寻找两个正序数组的中位数                   |  🔴  | 复杂二分           |  ⭐⭐⭐  |
+| 8   | [69](https://leetcode.cn/problems/sqrtx/)                                                   | x 的平方根                                 |  🟢  | 答案二分           |   ⭐⭐   |
+| 9   | [367](https://leetcode.cn/problems/valid-perfect-square/)                                   | 有效的完全平方数                           |  🟢  | 二分验证           |    ⭐    |
+| 10  | [153](https://leetcode.cn/problems/find-minimum-in-rotated-sorted-array/)                   | 寻找旋转排序数组中的最小值                 |  🟡  | 旋转数组           |   ⭐⭐   |
+| 11  | [658](https://leetcode.cn/problems/find-k-closest-elements/)                                | 找到 K 个最接近的元素                      |  🟡  | 二分 + 双指针扩展  |   ⭐⭐   |
+| 12  | [162](https://leetcode.cn/problems/find-peak-element/)                                      | 寻找峰值                                   |  🟡  | 局部单调性         |   ⭐⭐   |
+| 13  | [852](https://leetcode.cn/problems/peak-index-in-a-mountain-array/)                         | 山脉数组的峰顶索引                         |  🟢  | 二分找峰顶         |   ⭐⭐   |
+| 14  | [875](https://leetcode.cn/problems/koko-eating-bananas/)                                    | 爱吃香蕉的珂珂                             |  🟡  | **答案二分**       |  ⭐⭐⭐  |
+| 15  | [1011](https://leetcode.cn/problems/capacity-to-ship-packages-within-d-days/)               | 在 D 天内送达包裹的能力                    |  🟡  | **答案二分**       |  ⭐⭐⭐  |
+| 16  | [1283](https://leetcode.cn/problems/find-the-smallest-divisor-given-a-threshold/)           | 使结果不超过阈值的最小除数                 |  🟡  | **答案二分**       |  ⭐⭐⭐  |
+| 17  | [410](https://leetcode.cn/problems/split-array-largest-sum/)                                | 分割数组的最大值                           |  🔴  | 答案二分           |  ⭐⭐⭐  |
+| 18  | [4](https://leetcode.cn/problems/median-of-two-sorted-arrays/)                              | 寻找两个正序数组的中位数                   |  🔴  | 复杂二分           |  ⭐⭐⭐  |
 
 ---
 

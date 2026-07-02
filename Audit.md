@@ -6,11 +6,13 @@
 
 ## 当前审计结果
 
+> 数字会随内容更新而变化，以 `node scripts/audit-docs.mjs` 的输出为准。
+
 | 项目 | 结果 |
 |---|---|
-| 核心算法框架文件数 | 41 个 Markdown 文件（`algorithm-frameworks/00-40`） |
-| 内容文件数 | 48 个 Markdown 文件（不含 README） |
-| Mermaid 图数量 | 126 个 |
+| 核心算法框架文件数 | 42 个 Markdown 文件（`algorithm-frameworks/00-41`） |
+| 内容文件数 | 49 个 Markdown 文件（不含 README） |
+| Mermaid 图数量 | 130 个 |
 | Markdown 代码围栏 | 已检查未发现未闭合代码块 |
 | 坏链接残留 | 已检查旧的暂缺关联阅读引用 |
 | 核心一句话覆盖 | 除 `INDEX.md` / `README.md` 入口文件外，专题文件已覆盖 |

@@ -478,12 +478,12 @@
 | 状态 | 题号 | 题名 | 难度 | 模式 | 跳转 | 思路 |
 |---|---|---|---|---|---|---|
 | ✅ | 155 | Min Stack | Easy | 栈 | [18-monotonic-stack](../algorithm-frameworks/18-monotonic-stack.md) | 辅助栈 / 差值法 |
-| ✅ | 20 | Valid Parentheses | Easy | 栈 | [18-monotonic-stack](../algorithm-frameworks/18-monotonic-stack.md) | 左括号入栈，右括号匹配弹出 |
+| ✅ | 20 | Valid Parentheses | Easy | 栈与队列 | [41-stack-and-queue](../algorithm-frameworks/41-stack-and-queue.md) | 左括号入栈，右括号匹配弹出 |
 | ✅ | 85 | Maximal Rectangle | Hard | 单调栈 | [18-monotonic-stack](../algorithm-frameworks/18-monotonic-stack.md) | 逐行累加高度 + 单调栈求最大矩形 |
-| ✅ | 224 | Basic Calculator | Hard | 栈 | [18-monotonic-stack](../algorithm-frameworks/18-monotonic-stack.md) | 双栈（操作数+操作符）/ 展开符号法 |
-| ✅ | 227 | Basic Calculator II | Medium | 栈 | [18-monotonic-stack](../algorithm-frameworks/18-monotonic-stack.md) | 栈存中间结果，遇到 +- 入栈，遇到 \*/ 计算后入栈 |
-| ✅ | 394 | Decode String | Medium | 栈 | [18-monotonic-stack](../algorithm-frameworks/18-monotonic-stack.md) | 双栈（数字 + 字符串），遇到 ] 出栈构造 |
-| ✅ | 1249 | Minimum Remove to Make Valid Parentheses | Medium | 栈 | [18-monotonic-stack](../algorithm-frameworks/18-monotonic-stack.md) | 栈记录多余括号下标 |
+| ✅ | 224 | Basic Calculator | Hard | 栈与队列 | [41-stack-and-queue](../algorithm-frameworks/41-stack-and-queue.md) | 双栈（操作数+操作符）/ 展开符号法 |
+| ✅ | 227 | Basic Calculator II | Medium | 栈与队列 | [41-stack-and-queue](../algorithm-frameworks/41-stack-and-queue.md) | 栈存中间结果，遇到 +- 入栈，遇到 \*/ 计算后入栈 |
+| ✅ | 394 | Decode String | Medium | 栈与队列 | [41-stack-and-queue](../algorithm-frameworks/41-stack-and-queue.md) | 双栈（数字 + 字符串），遇到 ] 出栈构造 |
+| ✅ | 1249 | Minimum Remove to Make Valid Parentheses | Medium | 栈与队列 | [41-stack-and-queue](../algorithm-frameworks/41-stack-and-queue.md) | 栈记录多余括号下标 |
 
 ### Monotonic Stack
 
@@ -644,10 +644,10 @@
 |---|---|---|---|---|---|---|
 | ✅ | 716 | Max Stack | Medium | 二叉树 | [14-binary-tree-advanced](../algorithm-frameworks/14-binary-tree-advanced.md) | 双栈/双向链表 + TreeMap |
 | ✅ | 232 | Implement Queue using Stacks | Easy | 语言基础 / 手写结构 | [95-basic-coding-challenges](../reference/95-basic-coding-challenges.md) | 双栈倒腾 |
-| ✅ | 150 | Evaluate Reverse Polish Notation | Medium | 栈 | [18-monotonic-stack](../algorithm-frameworks/18-monotonic-stack.md) | 遇到操作符弹出两个运算再入栈 |
+| ✅ | 150 | Evaluate Reverse Polish Notation | Medium | 栈与队列 | [41-stack-and-queue](../algorithm-frameworks/41-stack-and-queue.md) | 遇到操作符弹出两个运算再入栈 |
 | ✅ | 1472 | Design Browser History | Medium | 栈 | [18-monotonic-stack](../algorithm-frameworks/18-monotonic-stack.md) | 双栈/数组+指针 |
 | ✅ | 1209 | Remove All Adjacent Duplicates in String II | Medium | 栈 | [18-monotonic-stack](../algorithm-frameworks/18-monotonic-stack.md) | 栈存 (字符,连续计数) |
-| ✅ | 735 | Asteroid Collision | Medium | 栈 | [18-monotonic-stack](../algorithm-frameworks/18-monotonic-stack.md) | 栈模拟碰撞 |
+| ✅ | 735 | Asteroid Collision | Medium | 栈与队列 | [41-stack-and-queue](../algorithm-frameworks/41-stack-and-queue.md) | 栈模拟碰撞 |
 
 ### Hashmap / Hashset
 
@@ -810,7 +810,7 @@
 | ✅ | 322 | Coin Change | Medium | 背包 | [07-knapsack-problems](../algorithm-frameworks/07-knapsack-problems.md) | dp[i] = min(dp[i-coin] + 1) |
 | ✅ | 518 | Coin Change II | Medium | 背包 | [07-knapsack-problems](../algorithm-frameworks/07-knapsack-problems.md) | dp[j] += dp[j-coin] 完全背包计数 |
 | ✅ | 1048 | Longest String Chain | Medium | 动态规划 | [06-dp-framework](../algorithm-frameworks/06-dp-framework.md) | 排序 + 逐个去字符在 dp 中查找 |
-| ✅ | 32 | Longest Valid Parentheses | Hard | 栈 | [18-monotonic-stack](../algorithm-frameworks/18-monotonic-stack.md) | 栈/DP（遇到 ')' 找匹配位置 + 前导长度） |
+| ✅ | 32 | Longest Valid Parentheses | Hard | 栈与队列 | [41-stack-and-queue](../algorithm-frameworks/41-stack-and-queue.md) | 栈/DP（遇到 ')' 找匹配位置 + 前导长度） |
 | ✅ | 1043 | Partition Array for Maximum Sum | Medium | 双指针 | [15-two-pointers](../algorithm-frameworks/15-two-pointers.md) | dp[i] = max(dp[j] + (i-j)\*max(arr[j:i])) |
 | ✅ | 926 | Flip String to Monotone Increasing | Medium | 动态规划 | [06-dp-framework](../algorithm-frameworks/06-dp-framework.md) | dp[i][0/1] 翻转求单调 |
 

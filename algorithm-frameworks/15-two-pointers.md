@@ -33,36 +33,36 @@
 | 6   | [328](https://leetcode.cn/problems/odd-even-linked-list/)                  | 奇偶链表                  |  🟡  | 奇偶双指针分离再合并             |   ⭐⭐   |
 | 7   | [287](https://leetcode.cn/problems/find-the-duplicate-number/)             | 寻找重复数                |  🟡  | 值域映射为链表，快慢指针找环入口 |  ⭐⭐⭐  |
 | 8   | [26](https://leetcode.cn/problems/remove-duplicates-from-sorted-array/)    | 删除有序数组中的重复项    |  🟢  | 快指针读，慢指针写               |    ⭐    |
-| 6   | [80](https://leetcode.cn/problems/remove-duplicates-from-sorted-array-ii/) | 删除有序数组中的重复项 II |  🟡  | 允许最多两个重复                 |   ⭐⭐   |
-| 7   | [283](https://leetcode.cn/problems/move-zeroes/)                           | 移动零                    |  🟢  | 快慢指针非零前移，末尾补零       |    ⭐    |
+| 9   | [80](https://leetcode.cn/problems/remove-duplicates-from-sorted-array-ii/) | 删除有序数组中的重复项 II |  🟡  | 允许最多两个重复                 |   ⭐⭐   |
+| 10  | [283](https://leetcode.cn/problems/move-zeroes/)                           | 移动零                    |  🟢  | 快慢指针非零前移，末尾补零       |    ⭐    |
 
 ### 左右指针
 
 | #   | 题号                                                                  | 题目                   | 难度 | 核心思路               | 推荐指数 |
 | --- | --------------------------------------------------------------------- | ---------------------- | :--: | ---------------------- | :------: |
-| 8   | [167](https://leetcode.cn/problems/two-sum-ii-input-array-is-sorted/) | 两数之和 II            |  🟢  | 有序数组，左右夹逼     |    ⭐    |
-| 9   | [125](https://leetcode.cn/problems/valid-palindrome/)                 | 验证回文串             |  🟢  | 左右指针忽略非字母数字 |    ⭐    |
-| 10  | [345](https://leetcode.cn/problems/reverse-vowels-of-a-string/)       | 反转字符串中的元音字母 |  🟢  | 左右指针找元音互换     |    ⭐    |
-| 11  | [680](https://leetcode.cn/problems/valid-palindrome-ii/)              | 验证回文串 II          |  🟢  | 最多跳过一个字符       |   ⭐⭐   |
-| 12  | [5](https://leetcode.cn/problems/longest-palindromic-substring/)      | 最长回文子串           |  🟡  | 中心扩展双指针         |   ⭐⭐   |
-| 13  | [11](https://leetcode.cn/problems/container-with-most-water/)         | 盛最多水的容器         |  🟡  | 左右指针，短板决定高度 |   ⭐⭐   |
-| 14  | [42](https://leetcode.cn/problems/trapping-rain-water/)               | 接雨水                 |  🔴  | 左右最大高度夹逼       |  ⭐⭐⭐  |
-| 15  | [845](https://leetcode.cn/problems/longest-mountain-in-array/)        | 数组中的最长山脉       |  🟡  | 双指针向左右扩展       |   ⭐⭐   |
+| 1   | [167](https://leetcode.cn/problems/two-sum-ii-input-array-is-sorted/) | 两数之和 II            |  🟢  | 有序数组，左右夹逼     |    ⭐    |
+| 2   | [125](https://leetcode.cn/problems/valid-palindrome/)                 | 验证回文串             |  🟢  | 左右指针忽略非字母数字 |    ⭐    |
+| 3   | [345](https://leetcode.cn/problems/reverse-vowels-of-a-string/)       | 反转字符串中的元音字母 |  🟢  | 左右指针找元音互换     |    ⭐    |
+| 4   | [680](https://leetcode.cn/problems/valid-palindrome-ii/)              | 验证回文串 II          |  🟢  | 最多跳过一个字符       |   ⭐⭐   |
+| 5   | [5](https://leetcode.cn/problems/longest-palindromic-substring/)      | 最长回文子串           |  🟡  | 中心扩展双指针         |   ⭐⭐   |
+| 6   | [11](https://leetcode.cn/problems/container-with-most-water/)         | 盛最多水的容器         |  🟡  | 左右指针，短板决定高度 |   ⭐⭐   |
+| 7   | [42](https://leetcode.cn/problems/trapping-rain-water/)               | 接雨水                 |  🔴  | 左右最大高度夹逼       |  ⭐⭐⭐  |
+| 8   | [845](https://leetcode.cn/problems/longest-mountain-in-array/)        | 数组中的最长山脉       |  🟡  | 双指针向左右扩展       |   ⭐⭐   |
 
 ### 归并双指针
 
 | #   | 题号                                                            | 题目             | 难度 | 核心思路               | 推荐指数 |
 | --- | --------------------------------------------------------------- | ---------------- | :--: | ---------------------- | :------: |
-| 14  | [88](https://leetcode.cn/problems/merge-sorted-array/)          | 合并两个有序数组 |  🟢  | 从后往前双指针         |    ⭐    |
-| 15  | [21](https://leetcode.cn/problems/merge-two-sorted-lists/)      | 合并两个有序链表 |  🟢  | dummy 头 + 双指针      |    ⭐    |
-| 16  | [349](https://leetcode.cn/problems/intersection-of-two-arrays/) | 两个数组的交集   |  🟢  | 排序 + 双指针 / 哈希集 |    ⭐    |
+| 1   | [88](https://leetcode.cn/problems/merge-sorted-array/)          | 合并两个有序数组 |  🟢  | 从后往前双指针         |    ⭐    |
+| 2   | [21](https://leetcode.cn/problems/merge-two-sorted-lists/)      | 合并两个有序链表 |  🟢  | dummy 头 + 双指针      |    ⭐    |
+| 3   | [349](https://leetcode.cn/problems/intersection-of-two-arrays/) | 两个数组的交集   |  🟢  | 排序 + 双指针 / 哈希集 |    ⭐    |
 
 ### 三指针分区
 
 | #   | 题号                                               | 题目     | 难度 | 核心思路                     | 推荐指数 |
 | --- | -------------------------------------------------- | -------- | :--: | ---------------------------- | :------: |
-| 17  | [75](https://leetcode.cn/problems/sort-colors/)    | 颜色分类 |  🟡  | 三指针 low/mid/high 荷兰国旗 |   ⭐⭐   |
-| 18  | [86](https://leetcode.cn/problems/partition-list/) | 分隔链表 |  🟡  | 双链表分别收集，再合并       |   ⭐⭐   |
+| 1   | [75](https://leetcode.cn/problems/sort-colors/)    | 颜色分类 |  🟡  | 三指针 low/mid/high 荷兰国旗 |   ⭐⭐   |
+| 2   | [86](https://leetcode.cn/problems/partition-list/) | 分隔链表 |  🟡  | 双链表分别收集，再合并       |   ⭐⭐   |
 
 ---
 

@@ -80,6 +80,8 @@ flowchart TD
 | 矩阵、网格 BFS/DFS、二维前缀和 | [37 矩阵技巧](../algorithm-frameworks/37-matrix-techniques.md) | 48, 54, 73, 200, 304, 542, 994 |
 | 面试口述、复杂度表达、正确性证明 | [38 面试表达](../algorithm-frameworks/38-interview-explanation-patterns.md) | 讲解模板 |
 | 高频模板题压缩清单 | [39 必背题](../algorithm-frameworks/39-must-solve-list.md) | 50 题 |
+| 状态压缩、集合枚举、TSP、访问标记 | [40 状态压缩 DP](../algorithm-frameworks/40-bitmask-dp.md) | 847, 943, 698, 1986 |
+| 括号匹配、表达式求值、字符串解码、双栈队列 | [41 栈与队列基础](../algorithm-frameworks/41-stack-and-queue.md) | 20, 150, 224, 227, 232, 394 |
 | 错题、复盘、触发词训练、7 天冲刺 | [90 复盘训练](../training/90-review-and-pattern-training.md) | 训练入口 |
 | 面试当天最后速查 | [91 面试当天速查](../training/91-interview-day-cheatsheet.md) | 30-60 分钟 |
 | 语言语法、基础函数、手写结构 | [95 语言基础与手写结构参考](../reference/95-basic-coding-challenges.md) | TS / Python |
@@ -93,7 +95,7 @@ flowchart TD
 |---|---|---|
 | 基础 / 字符串 / 数组热身 | 37, 214, 241, 463, 484 | [95 语言基础](../reference/95-basic-coding-challenges.md), [17 排序](../algorithm-frameworks/17-sorting-algorithms.md) |
 | 链表基础 | 225, 466, 483 | [19 链表](../algorithm-frameworks/19-linked-list-techniques.md) |
-| 栈与队列基础 | 40, 492, 494, 495 | [95 语言基础](../reference/95-basic-coding-challenges.md), [03 BFS](../algorithm-frameworks/03-bfs-framework.md) |
+| 栈与队列基础 | 20, 40, 150, 232, 492, 494, 495 | [41 栈与队列基础](../algorithm-frameworks/41-stack-and-queue.md), [95 语言基础](../reference/95-basic-coding-challenges.md) |
 | 朴素二分法 | 704, 34, 702, 153, 154, 278, 658 | [05 二分搜索](../algorithm-frameworks/05-binary-search.md) |
 | 条件二分法 | 33, 81, 4, 74, 162, 852 | [05 二分搜索](../algorithm-frameworks/05-binary-search.md), [37 矩阵](../algorithm-frameworks/37-matrix-techniques.md) |
 | 答案二分法 | 875, 1283, 69, Wood Cut, Copy Books | [05 二分搜索](../algorithm-frameworks/05-binary-search.md), [11 高楼扔鸡蛋](../algorithm-frameworks/11-egg-drop.md) |
@@ -120,7 +122,7 @@ flowchart TD
 | String | 28, 43, 49, 125, 242, 344, 680 | [22 回文串](../algorithm-frameworks/22-palindrome-and-string-techniques.md), [28 字符串匹配](../algorithm-frameworks/28-string-matching.md), [23 哈希表](../algorithm-frameworks/23-hash-table-techniques.md) |
 | Hash | 1, 49, 128, 149, 202, 205, 242, 349, 350 | [23 哈希表](../algorithm-frameworks/23-hash-table-techniques.md), [21 nSum](../algorithm-frameworks/21-n-sum-problems.md) |
 | Heap | 23, 215, 295, 347, 373, 378, 692, 703 | [24 堆](../algorithm-frameworks/24-heap-and-priority-queue.md) |
-| Stack / Monotonic Stack | 20, 84, 155, 224, 496, 503, 739, 907 | [18 单调栈](../algorithm-frameworks/18-monotonic-stack.md), [32 设计](../algorithm-frameworks/32-design-and-ood.md) |
+| Stack / Monotonic Stack | 20, 84, 155, 224, 496, 503, 739, 907 | [41 栈与队列基础](../algorithm-frameworks/41-stack-and-queue.md), [18 单调栈](../algorithm-frameworks/18-monotonic-stack.md), [32 设计](../algorithm-frameworks/32-design-and-ood.md) |
 | Trie | 208, 211, 212, 336, 421, 648, 677 | [30 Trie](../algorithm-frameworks/30-trie-prefix-tree.md) |
 | Union Find | 128, 200, 261, 305, 323, 547, 684, 721 | [26 并查集](../algorithm-frameworks/26-union-find.md) |
 | Sweep Line | 56, 57, 218, 252, 253, 391 | [25 区间](../algorithm-frameworks/25-interval-and-sweep-line.md) |
@@ -146,6 +148,7 @@ flowchart TD
 | 5 | Longest Palindromic Substring | 中心扩展 / DP | [22](../algorithm-frameworks/22-palindrome-and-string-techniques.md) |
 | 15 | 3Sum | 排序 + 双指针 | [21](../algorithm-frameworks/21-n-sum-problems.md) |
 | 19 | Remove Nth Node From End | 前后指针 | [19](../algorithm-frameworks/19-linked-list-techniques.md) |
+| 20 | Valid Parentheses | 栈 | [41](../algorithm-frameworks/41-stack-and-queue.md) |
 | 21 | Merge Two Sorted Lists | 链表 dummy | [19](../algorithm-frameworks/19-linked-list-techniques.md) |
 | 23 | Merge k Sorted Lists | 堆 | [24](../algorithm-frameworks/24-heap-and-priority-queue.md) |
 | 33 | Search in Rotated Sorted Array | 条件二分 | [05](../algorithm-frameworks/05-binary-search.md) |
@@ -220,7 +223,7 @@ flowchart TD
 | `02-05` | DFS / BFS / 回溯 / 二分 |
 | `06-11` | 动态规划 |
 | `12-27` | 树、指针、链表、哈希、堆、区间、图 |
-| `28-39` | 字符串匹配、设计、贪心、模式识别、进阶结构、必背题 |
+| `28-41` | 字符串匹配、设计、贪心、模式识别、进阶结构、必背题、状压 DP、栈与队列 |
 | `90-92` | 复盘训练、面试当天速查、质量审计 |
 | `95` | 语言基础与手写结构参考 |
 | `99` | 剑指 Offer |

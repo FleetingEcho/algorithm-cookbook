@@ -1,4 +1,4 @@
-# 位运算
+# 位运算与数论
 
 > 核心一句话：**位运算常考技巧：判断奇偶（x&1）、消除最低位1（x&(x-1)）、取最低位1（x&-x）、异或性质（x^x=0, x^0=x）。**
 
@@ -33,6 +33,9 @@ flowchart TD
 | 7   | [204](https://leetcode.cn/problems/count-primes/)      | 计数质数             |  🟢  | 埃氏筛            |   ⭐⭐   |
 | 8   | [50](https://leetcode.cn/problems/powx-n/)             | Pow(x, n)            |  🟡  | 快速幂            |   ⭐⭐   |
 | 9   | [372](https://leetcode.cn/problems/super-pow/)         | 超级次方             |  🟡  | 取模快速幂        |   ⭐⭐   |
+| 10  | [384](https://leetcode.cn/problems/shuffle-an-array/)  | 打乱数组             |  🟡  | Fisher-Yates 洗牌 |   ⭐⭐   |
+| 11  | [382](https://leetcode.cn/problems/linked-list-random-node/) | 链表随机节点   |  🟡  | 蓄水池抽样        |   ⭐⭐   |
+| 12  | [398](https://leetcode.cn/problems/random-pick-index/) | 随机数索引           |  🟡  | 蓄水池抽样        |   ⭐⭐   |
 
 ---
 
@@ -218,6 +221,79 @@ def sieve(n: int) -> list[bool]:
 
 ---
 
+## 🎲 随机化算法
+
+> 大厂高频：等概率打乱数组、从未知长度的流中等概率取样。核心都是**证明每个元素被选中的概率相等**。
+
+### Fisher-Yates 洗牌（LC 384）
+
+> 从后往前，每个位置和「它以及它之前的随机一个位置」交换。每个排列概率均为 1/n!。
+
+```typescript
+function shuffle(nums: number[]): number[] {
+  const arr = [...nums];
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1)); // ⚠️ [0, i] 含 i 本身
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+```
+
+```python
+import random
+
+def shuffle(nums: list[int]) -> list[int]:
+    arr = nums[:]
+    for i in range(len(arr) - 1, 0, -1):
+        j = random.randint(0, i)  # 含 i 本身，否则分布不均匀
+        arr[i], arr[j] = arr[j], arr[i]
+    return arr
+```
+
+> ⚠️ 常见错误：`j = random(0, n-1)`（每轮都在全范围选）看似更随机，实际产生 n^n 种路径映射到 n! 种排列，无法均分 — 必须是 `[0, i]`。
+
+### 蓄水池抽样（LC 382 / 398）
+
+> 数据流长度未知、只能扫一遍，等概率选 1 个：第 i 个元素以 1/i 的概率替换当前候选。
+
+```typescript
+// LC 398：值等于 target 的索引中等概率返回一个
+function pick(nums: number[], target: number): number {
+  let ans = -1;
+  let count = 0;
+  for (let i = 0; i < nums.length; i++) {
+    if (nums[i] === target) {
+      count++;
+      if (Math.random() < 1 / count) ans = i; // 第 count 个候选以 1/count 概率当选
+    }
+  }
+  return ans;
+}
+```
+
+```python
+import random
+
+def pick(nums: list[int], target: int) -> int:
+    ans, count = -1, 0
+    for i, x in enumerate(nums):
+        if x == target:
+            count += 1
+            if random.randint(1, count) == 1:  # 1/count 的概率替换
+                ans = i
+    return ans
+```
+
+概率证明（选第 k 个，共 n 个候选）：
+
+```
+P(第 k 个最终当选) = 1/k × (1 - 1/(k+1)) × ... × (1 - 1/n)
+                  = 1/k × k/(k+1) × ... × (n-1)/n = 1/n ✅
+```
+
+---
+
 ## 🎯 易错点
 
 ```
@@ -229,6 +305,8 @@ def sieve(n: int) -> list[bool]:
 [ ] 埃氏筛内层从 i*i 开始，不是 2*i（更小的倍数已被标记过）。
 [ ] TS/JS 大数乘法可能超过 Number.MAX_SAFE_INTEGER，需用 BigInt 或分步取模。
 [ ] Python 的 pow(b, e, m) 三参数形式直接支持快速幂，效率高于手写循环。
+[ ] Fisher-Yates 每轮随机范围是 [0, i]（含 i），写成全范围会分布不均。
+[ ] 蓄水池抽样第 i 个候选的替换概率是 1/i，不是 1/n（n 未知才用它）。
 ```
 
 ---
